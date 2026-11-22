@@ -1,0 +1,52 @@
+<html>
+	<head>
+		<title>Lobby</title>
+	</head>
+	<script src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
+	<style>
+	.room {
+		opacity: 0.7 ;
+		cursor: pointer;
+		transform: translate(-50%,-50%);
+		position: absolute;
+		z-index: 1;
+	}
+	p:hover + .room{
+		opacity: 0.9;
+		transform: translate(-50%,-50%) scale(1.2);
+		filter: opacity(0.5) drop-shadow(0 0 0 blue);
+	}
+	.room:hover {
+		opacity: 0.9;
+		transform: translate(-50%,-50%) scale(1.2);
+		filter: opacity(0.5) drop-shadow(0 0 0 blue);
+	}
+	p {
+		cursor: pointer;
+	}
+	</style>
+	<body style="margin: 0 0; overflow: hidden;">
+		<div>
+		<img src="../assets/images/lobby/lobby-bg.png" width="100%;" height="100%;" style="position:relative;">
+		<div style="position:absolute; top: 0%; left: 0%; width: 0; height: 0; z-index: 2; border-top: 12vh solid rgba(255,255,255,0.7); border-right: 100vw solid transparent;">
+		</div>
+		<p style="position:absolute; top: 6%; left: 4%; z-index: 3; margin: 0 0; font-size: 8vmin; font-family: Arial; transform: translate(-0%,-50%); cursor: auto;">LOBBY</p>
+		<p onclick="location.href = '../rooms/room-1.html'"  style="font-size: 25px; color: #FFCD8C; font-family: Arial; position: absolute; z-index: 2; transform: translate(-50%,-50%); top: 88%; left: 87%;">Room 1</p>
+		<img onclick="location.href = '../rooms/room-1.html'"  src="../assets/images/lobby/room-1.png" class="room"  style="top: 90%; left: 90%; width: 23%; height:28.5407982%;">
+		<p onclick="location.href = '../rooms/room-2.html'"  style="font-size: 25px; color: #FFCD8C; font-family: Arial; position: absolute; z-index: 2; transform: translate(-50%,-50%); top: 71%; left: 74.7%;">Room 2</p>
+		<img onclick="location.href = '../rooms/room-2.html'"  src="../assets/images/lobby/room-2.png" class="room"  style="top: 76%; left: 74.7%; width: 8%; height: 30.8308204%;">
+		<p onclick="location.href = '../rooms/room-3.html'"  style="font-size: 25px; color: #FFCD8C; font-family: Arial; position: absolute; z-index: 2; transform: translate(-50%,-50%); top: 61%; left: 68%;">Room 3</p>
+		<img onclick="location.href = '../rooms/room-3.html'" src="../assets/images/lobby/room-3.png" class="room" style="top: 65%; left: 68%; width: 5%; height: 23.3388027%;">
+		<p onclick="location.href = '../rooms/room-4.html'"  style="font-size: 25px; color: #FFCD8C; font-family: Arial; position: absolute; z-index: 2; transform: translate(-50%,-50%); top: 61%; left: 32.5%;">Room 4</p>
+		<img onclick="location.href = '../rooms/room-4.html'"  src="../assets/images/lobby/room-4.png" class="room"  style="top: 65%; left: 32.5%; width: 5%; height: 22.0898004%;">
+		<p onclick="location.href = '../rooms/room-5.html'"  style="font-size: 25px; color: #FFCD8C; font-family: Arial; position: absolute; z-index: 2; transform: translate(-50%,-50%); top: 72%; left: 25.5%;">Room 5</p>
+		<img onclick="location.href = '../rooms/room-5.html'"  src="../assets/images/lobby/room-5.png" class="room"  style="top: 76%; left: 25.5%; width: 9%; height: 33.8241685%;">
+		<p onclick="location.href = '../rooms/room-6.html'"  style="font-size: 25px; color: #FFCD8C; font-family: Arial; position: absolute; z-index: 2; transform: translate(-50%,-50%); top: 90%; left: 11%;">Room 6</p>
+		<img onclick="location.href = '../rooms/room-6.html'"  src="../assets/images/lobby/room-6.png" class="room"  style="top: 90%; left: 11%; width: 20%; height: 32.0503326%;">
+		<p align="center" onclick="location.href = 'curators-office.html'"  style="font-size: 16px; color: #FFCD8C; font-family: Arial; position: absolute; z-index: 2; transform: translate(-50%,-50%); top: 56.5%; left: 42%; transform: translate(-50%, -50%);">Curator's<br>Office</p>
+		<img onclick="location.href = 'curators-office.html'"  src="../assets/images/lobby/curators-office.png" class="room"  style="top: 58%; left: 42%; width: 7%; height: 10.0123609%">
+		<p onclick="location.href = 'references-1.html'"  style="font-size: 16px; color: #FFCD8C; font-family: Arial; position: absolute; z-index: 2; transform: translate(-50%,-50%); top: 56%; left: 59%; transform: translate(-50%, -50%);">References</p>
+		<img onclick="location.href = 'references-1.html'"  src="../assets/images/lobby/references.png" class="room"  style="top: 57.5%; left: 59%; width: 7%; height: 10.0123609%">
+		</div>
+	</body>
+</html>
